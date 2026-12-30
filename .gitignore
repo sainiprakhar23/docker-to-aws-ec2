@@ -1,0 +1,7 @@
+# Never commit private keys, credentials, or local environment files.
+*.pem
+.env
+.env.*
+.aws/
+.DS_Store
+Thumbs.db
